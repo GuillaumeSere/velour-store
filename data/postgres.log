@@ -1,0 +1,109 @@
+2026-12-14 16:22:12.469 CET [15836] LOG:  starting PostgreSQL 19.0 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit
+2026-12-14 16:22:12.476 CET [15836] LOG:  listening on IPv6 address "::1", port 5433
+2026-12-14 16:22:12.476 CET [15836] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-12-14 16:22:12.672 CET [15868] LOG:  database system was shut down at 2026-12-14 16:13:07 CET
+2026-12-14 16:22:12.692 CET [15836] LOG:  database system is ready to accept connections
+2026-12-14 16:22:22.459 CET [16176] FATAL:  empty password returned by client
+2026-12-14 16:22:22.525 CET [2776] FATAL:  database "velour" does not exist
+2026-12-14 16:22:32.862 CET [17232] FATAL:  empty password returned by client
+2026-12-14 16:23:26.736 CET [16772] FATAL:  empty password returned by client
+2026-12-14 16:23:27.182 CET [16560] FATAL:  empty password returned by client
+2026-12-14 16:23:27.342 CET [15316] FATAL:  empty password returned by client
+2026-12-14 16:23:28.455 CET [10520] FATAL:  empty password returned by client
+2026-12-14 16:23:49.376 CET [13096] FATAL:  empty password returned by client
+2026-12-14 16:23:58.408 CET [16808] FATAL:  empty password returned by client
+2026-12-14 16:23:58.573 CET [1736] FATAL:  empty password returned by client
+2026-12-14 16:23:58.773 CET [16364] FATAL:  empty password returned by client
+2026-12-14 16:23:59.886 CET [7304] FATAL:  empty password returned by client
+2026-12-14 16:24:06.825 CET [2844] FATAL:  empty password returned by client
+2026-12-14 16:24:19.727 CET [11584] FATAL:  empty password returned by client
+2026-12-14 16:24:44.521 CET [15632] ERROR:  relation "public.User" does not exist at character 56
+2026-12-14 16:24:44.521 CET [15632] STATEMENT:  SELECT COUNT(*) FROM (SELECT "public"."User"."id" FROM "public"."User" WHERE 1=1 OFFSET $1) AS "sub"
+2026-12-14 16:24:55.397 CET [6876] FATAL:  empty password returned by client
+2026-12-14 16:25:19.960 CET [12376] FATAL:  empty password returned by client
+2026-12-14 16:25:20.099 CET [16372] FATAL:  empty password returned by client
+2026-12-14 16:25:20.754 CET [2340] FATAL:  empty password returned by client
+2026-12-14 16:25:21.762 CET [1900] FATAL:  empty password returned by client
+2026-12-14 16:25:28.801 CET [17312] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:27:00.657 CET [1148] FATAL:  empty password returned by client
+2026-12-14 16:27:01.056 CET [15988] FATAL:  empty password returned by client
+2026-12-14 16:27:01.529 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.529 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfej59000a3s9jt2qn0br5, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.529 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.584 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.584 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfej7o000m3s9je92b4dfs, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.584 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.607 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.607 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfej8h000u3s9jpop9mxpw, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.607 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.636 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.636 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfej9400133s9jm5lo2ngz, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.636 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.665 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.665 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfej9v001g3s9jam8gjctb, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.665 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.698 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.698 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejar001q3s9jom5x2i9j, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.698 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.715 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.715 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejbi001z3s9jzs2yie5j, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.715 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.732 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.732 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejbx00293s9jespg15hl, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.732 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.756 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.756 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejcn002k3s9j836je4hu, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.756 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.769 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.769 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejd0002r3s9jyd05snzw, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.769 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.788 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.788 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejdj00313s9jztg287w0, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.788 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.802 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.802 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejdy003b3s9j7ht4s2le, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.802 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.822 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.822 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejeb003i3s9jun0jn4gq, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.822 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.837 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.837 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejex003z3s9jyswdlyb4, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.837 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.866 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.866 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejff00493s9jycnehhdn, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.866 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.908 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.908 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejgr004g3s9jklfq9ehn, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.908 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:01.976 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:01.976 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfeji5004o3s9jf31eefyl, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:01.976 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:02.111 CET [9204] ERROR:  duplicate key value violates unique constraint "Review_productId_userId_key"
+2026-12-14 16:27:02.111 CET [9204] DETAIL:  Key ("productId", "userId")=(cmxnfejmg004w3s9jxp9phola, cmxnfej1b00013s9jonp5xctz) already exists.
+2026-12-14 16:27:02.111 CET [9204] STATEMENT:  INSERT INTO "public"."Review" ("id","productId","userId","rating","title","body","createdAt") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "public"."Review"."id", "public"."Review"."productId", "public"."Review"."userId", "public"."Review"."rating", "public"."Review"."title", "public"."Review"."body", "public"."Review"."createdAt"
+2026-12-14 16:27:02.422 CET [13160] FATAL:  empty password returned by client
+2026-12-14 16:27:12.717 CET [11568] LOG:  checkpoint starting: time
+2026-12-14 16:27:19.583 CET [16764] LOG:  invalid length of startup packet
+2026-12-14 16:27:19.630 CET [16168] LOG:  invalid length of startup packet
+2026-12-14 16:27:20.212 CET [13784] FATAL:  empty password returned by client
+2026-12-14 16:27:30.580 CET [11048] LOG:  invalid length of startup packet
+2026-12-14 16:27:30.606 CET [7404] FATAL:  empty password returned by client
+2026-12-14 16:29:15.267 CET [11568] LOG:  checkpoint complete: time: wrote 1124 buffers (6.9%), wrote 3 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=122.029 s, sync=0.354 s, total=122.568 s; sync files=397, longest=0.003 s, average=0.001 s; distance=5404 kB, estimate=5404 kB; lsn=0/01D7B3C8, redo lsn=0/01D7B338
+2026-12-14 16:32:12.298 CET [11568] LOG:  checkpoint starting: time
+2026-12-14 16:32:12.446 CET [11568] LOG:  checkpoint complete: time: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.114 s, sync=0.003 s, total=0.148 s; sync files=1, longest=0.003 s, average=0.003 s; distance=4 kB, estimate=4864 kB; lsn=0/01D7C408, redo lsn=0/01D7C3B0
+2026-12-14 16:33:00.760 CET [1112] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:33:00.760 CET [1380] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:33:00.791 CET [5308] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:33:00.800 CET [16980] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:33:00.810 CET [13376] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-12-14 16:33:43.327 CET [15836] LOG:  background worker "logical replication launcher" (PID 16232) exited with exit code 1
+2026-12-14 16:33:43.328 CET [15836] LOG:  terminating any other active server processes
+2026-12-14 16:33:43.346 CET [15836] LOG:  all server processes terminated; reinitializing
+2026-12-14 16:33:43.423 CET [15876] LOG:  database system was interrupted; last known up at 2026-12-14 16:32:12 CET
+2026-12-14 16:33:43.602 CET [15876] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-14 16:33:43.608 CET [15876] LOG:  redo starts at 0/01D7C3B0
+2026-12-14 16:33:43.608 CET [15876] LOG:  invalid record length at 0/01D7C4C0: expected at least 24, got 0
+2026-12-14 16:33:43.608 CET [15876] LOG:  redo done at 0/01D7C488 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 16:33:43.641 CET [7668] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-14 16:33:43.659 CET [7668] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.004 s, total=0.047 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/01D7C4C0, redo lsn=0/01D7C4C0
+2026-12-14 16:33:43.673 CET [15836] LOG:  database system is ready to accept connections

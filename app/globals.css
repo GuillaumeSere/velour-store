@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Vélour — design tokens.
+  Warm paper neutrals tinted toward the brand hue, one committed brand colour
+  ("pétrole": a deep blue-green), used boldly for the masthead band, the footer
+  and primary actions. All values OKLCH.
+*/
+:root {
+  --canvas: oklch(0.984 0.004 85);
+  --surface: oklch(1 0 0);
+  --surface-sunk: oklch(0.966 0.006 85);
+  --ink: oklch(0.22 0.014 210);
+  --ink-muted: oklch(0.47 0.012 210);
+  --ink-faint: oklch(0.62 0.01 210);
+  --line: oklch(0.906 0.008 85);
+  --brand: oklch(0.42 0.062 213);
+  --brand-hover: oklch(0.36 0.062 213);
+  --brand-soft: oklch(0.94 0.018 213);
+  --on-brand: oklch(0.985 0.004 213);
+  --signal: oklch(0.55 0.14 25);
+  --success: oklch(0.5 0.09 155);
+  --warning: oklch(0.62 0.11 75);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  text-wrap: balance;
+  font-weight: 500;
+}
+
+/* One small, deliberate motion vocabulary. */
+@media (prefers-reduced-motion: no-preference) {
+  .lift {
+    transition: transform 180ms ease-out, opacity 180ms ease-out, box-shadow 180ms ease-out;
+  }
+  .lift:hover {
+    transform: translateY(-2px);
+  }
+  .fade-in {
+    animation: fadeIn 260ms ease-out both;
+  }
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+::selection {
+  background: var(--brand-soft);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.rail::-webkit-scrollbar {
+  height: 6px;
+}
+.rail::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 99px;
+}
